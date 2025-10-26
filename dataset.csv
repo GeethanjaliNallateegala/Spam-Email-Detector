@@ -1,0 +1,7 @@
+Email_Text,Label
+"You won a lottery of $1000!","spam"
+"Let's meet for lunch tomorrow.","ham"
+"Congratulations, you've been selected!","spam"
+"Are you coming to the meeting today?","ham"
+"Get free coupons now!","spam"
+"Your invoice has been generated.","ham"
